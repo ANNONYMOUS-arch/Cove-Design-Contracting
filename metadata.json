@@ -1,0 +1,8 @@
+{
+  "name": "Cove Design & Contracting LTD (CDC)",
+  "description": "Construction, architectural design, interior finishing, electrical, solar, and building contracting services in Nnewi, Anambra State, Nigeria.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
